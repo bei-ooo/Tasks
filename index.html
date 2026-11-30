@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+   <meta charset="UTF-8">
+   <title>个人静态网页</title>
+   <style>
+         body
+         {
+           background-color:#e8f0fe;
+           font-family:"FangSong_GB2312","仿宋GB_2312",sans-serif;
+          }
+         .card
+         {
+           width: 520px;
+           margin: 40px  auto;
+           background: #ffed6e0;
+           padding: 30px;
+           border-radius: 12px;
+           text-align: center;
+         }
+         .avatar
+         {
+           width: 120px;
+           height: 120px;
+           border-radius: 12px;
+           obiect-fit: cover;
+         }
+         .quote
+         {
+           background: #f0f6ff;
+           padding: 12px;
+           boeder-radius: 8px;
+           color: #335599;
+         }
+         ul
+          {
+            text-align: left;
+           }
+          a
+           {
+             color: #b8a9d9;
+           }
+          a:hover
+           {
+              color: #8064b8;
+            }
+   </style>
+</head>
+<body>
+  <div class=".card">
+        <h1>李汶蓓</h1>
+        <img class="avatar" src="f5a68c73328e332770479e3744069711.jpg" alt="头像">
+        <p>大一计算机科学与技术专业|爱好编程，正在学习C语言、HTML、CSS</p >
+        <div class=".quote">
+               喜欢的一句话：别怕路长梦远，总有星光照耀
+        </div>
+        <h2>关于我</h2>
+        <p>喜欢钻研代码，愿意尝试，会为了目标不断努力，Mbti是intp，星座是巨蟹座。</p >
+        <h2>学习技能</h2>
+        <ul>
+              <li>C语言</li>
+              <li>HTML+CSS</li>
+              <li>Markdown</li>
+              <li>GitHub、Git</li>
+         </ul>
+         <h2>链接</h2>
+         <p><a href="https://github.com/bei-ooo/Tasks ">GitHub</a ></p >
+         <p>QQ:2925733524</p >
+  </div>
+  <script>
+      let now = new Date();
+      let hour = now.getHours()；
+      let msg;
+      if(hour<12)msg="早上好";
+      else if(hour<18)msg="下午好";
+      else msg="晚上好";
+      document.write(`<p>${msg}!  今天是：${now.toLocaleDateString()}</p >`);
+   </script>
+</body>
+</html>
