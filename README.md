@@ -15,3 +15,14 @@ Geek
 - [Git学习感想](Git学习感想.md)
 - [Git进阶笔记](Git进阶笔记.md)
 - [考核二问题解决记录](考核二问题解决记录.md)
+### 考核三
+- [HTML学习笔记](HTML学习笔记.md)
+- [CSS学习笔记](CSS学习笔记.md)
+- [JS(JaveScript)学习笔记](JS(JaveScript)学习笔记.md)
+- [考核三thought](考核三thought.md)
+- [页面编后感](页面编后感.md)
+- [个人静态网页](https://bei-ooo.github.io/Tasks/)
+
+
+
+
