@@ -1,7 +1,7 @@
 # CSS学习笔记
 ## 1. CSS怎么写
-1. 新建style.css,在HTML的<head>里引入
-- <link rel="stylesheet" href="style.css">
+1. 新建style.css,在HTML的head里引入
+- link rel="stylesheet" href="style.css"
 2. CSS基本格式
 - 选择器 {
 - 属性: 值;
