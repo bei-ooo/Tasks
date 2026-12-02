@@ -12,29 +12,17 @@
 - { name: "Tom" } （object 对象）
 - [1, 2, 3]    （数组也是 object）
 3. 运算符
-+ - * / %      ( 加减乘除取余)
-===  !==       (等于、不等于)
->  <  >=  <=    (比较)
-&&  ||  !      (与、或、非)
-4. 条件
-- if (age >= 18) {
--  console.log("成年");
-- } else {
--  console.log("未成年");
-- }
-5. 循环（常用)
-- for (let i = 0; i < 3; i++) {
--  console.log(i); // 0 1 2
-- }
-
-- const arr = ["a", "b", "c"];
-- for (const item of arr) {
--  console.log(item);
-- }
+- `+` `-` `*` `/` `%` （加减乘除取余）
+- `===` `!==` （等于、不等于）
+- `>` `<` `>=` `<=` （比较）
+- `&&` `||` `!` （与、或、非）
+4. 条件判断
+- `if (年龄 >= 18) { console.log("成年"); } else { console.log("未成年"); }`
+5. 循环（常用）
+- `for (let i = 0; i < 3; i++) { console.log(i); }` // 输出 0 1 2
+- `const arr = ["a", "b", "c"]; for (const item of arr) { console.log(item); }`
 6. 模板字符串
-- const name = "Tom";
-- console.log(`你好，${name}`); //你好，Tom(用反引号  ` ，${} 里放变量。)
-
+- `const name = "Tom"; console.log(`你好，${name}`);` 反引号包裹，`${}` 里面放变量
 ## 2. 函数
 1. 普通函数
 - function add(a, b) {
