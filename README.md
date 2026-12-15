@@ -20,11 +20,10 @@ Geek
 - [CSS学习笔记](CSS学习笔记.md)
 - [JS(JaveScript)学习笔记](JS(JaveScript)学习笔记.md)
 - [考核三thought](考核三thought.md)
-### 考核四
-- [考核四学习笔记](考核四学习笔记.md)
 - [页面编后感](页面编后感.md)
 - [个人静态网页](https://bei-ooo.github.io/Tasks/)
-
+### 考核四
+- [考核四学习笔记](考核四学习笔记.md)
 
 
 
