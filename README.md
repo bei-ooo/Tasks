@@ -22,7 +22,8 @@ Geek
 - [考核三thought](考核三thought.md)
 - [页面编后感](页面编后感.md)
 - [个人静态网页](https://bei-ooo.github.io/Tasks/)
-
+### 考核四
+- [考核四学习总结](考核四学习总结.md)
 
 
 
